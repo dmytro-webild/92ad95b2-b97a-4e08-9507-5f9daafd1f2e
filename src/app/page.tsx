@@ -104,7 +104,7 @@ export default function LandingPage() {
           href: "#contact",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/large-room-with-large-window-couch-with-pillows-it_188544-27425.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/large-room-with-large-window-couch-with-pillows-it_188544-27425.jpg?_wi=1"
       avatars={[
         {
           src: "http://img.b2bpic.net/free-photo/friendly-young-interracial-girls-good-mood-wear-nightgowns-pajama-party-leisure-lifestyle-beauty-concept_197531-31732.jpg",
@@ -256,7 +256,7 @@ export default function LandingPage() {
           description: "Expertly executed rituals",
           bentoComponent: "reveal-icon",
           icon: Shield,
-          imageSrc: "http://img.b2bpic.net/free-photo/large-room-with-large-window-couch-with-pillows-it_188544-27425.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/large-room-with-large-window-couch-with-pillows-it_188544-27425.jpg?_wi=2",
           imageAlt: "Stylish room with blurred effect",
         },
         {
@@ -264,7 +264,7 @@ export default function LandingPage() {
           description: "Look and feel your best",
           bentoComponent: "reveal-icon",
           icon: Star,
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-beautiful-young-woman-with-folded-arms_23-2147876782.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/portrait-beautiful-young-woman-with-folded-arms_23-2147876782.jpg?_wi=1",
           imageAlt: "Stylish room with blurred effect",
         },
       ]}
@@ -282,7 +282,7 @@ export default function LandingPage() {
         {
           id: "nisha",
           name: "Nisha - Founder",
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-beautiful-young-woman-with-folded-arms_23-2147876782.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/portrait-beautiful-young-woman-with-folded-arms_23-2147876782.jpg?_wi=2",
           imageAlt: "Nisha Founder Portrait",
         },
       ]}
